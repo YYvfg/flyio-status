@@ -3,8 +3,8 @@
   "node_status": "stopped",
   "machine_state_since": "2026-11-30T02:59:13Z",
   "region": "sin",
-  "egress_30d": "10.34 MB",
-  "egress_bytes_30d": 10844355,
+  "egress_30d": "10.32 MB",
+  "egress_bytes_30d": 10825777,
   "runtime_total": "34 分钟",
   "credit_total_usd": 1.0,
   "credit_used_estimate_usd": 0.0,
@@ -15,6 +15,6 @@
   "spend_alert_usd": 5,
   "trial_note": "试用期机器每 5 分钟自动停机，绑卡后解除",
   "allowance_note": "$1 体验金剩余额度请看账单页",
-  "updated_at": "2026-11-30 02:59:44",
+  "updated_at": "2026-11-30 03:04:47",
   "stale": false
 }
