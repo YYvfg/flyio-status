@@ -1,11 +1,11 @@
 {
   "node": "Fly.io-新加坡",
-  "node_status": "stopped",
-  "machine_state_since": "2026-11-30T03:24:03Z",
+  "node_status": "started",
+  "machine_state_since": "2026-11-30T03:27:48Z",
   "region": "sin",
-  "egress_30d": "10.35 MB",
-  "egress_bytes_30d": 10857037,
-  "runtime_total": "39 分钟",
+  "egress_30d": "10.58 MB",
+  "egress_bytes_30d": 11094394,
+  "runtime_total": "44 分钟",
   "credit_total_usd": 1.0,
   "credit_used_estimate_usd": 0.0,
   "credit_remaining_estimate_usd": 1.0,
@@ -15,6 +15,6 @@
   "spend_alert_usd": 5,
   "trial_note": "试用期机器每 5 分钟自动停机，绑卡后解除",
   "allowance_note": "$1 体验金剩余额度请看账单页",
-  "updated_at": "2026-11-30 03:24:58",
+  "updated_at": "2026-11-30 03:30:02",
   "stale": false
 }
