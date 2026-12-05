@@ -3,9 +3,9 @@
   "node_status": "started",
   "machine_state_since": "2026-12-01T02:01:23Z",
   "region": "sin",
-  "egress_30d": "1.79 GB",
-  "egress_bytes_30d": 1924432723,
-  "runtime_total": "111.0 小时",
+  "egress_30d": "1.85 GB",
+  "egress_bytes_30d": 1984182775,
+  "runtime_total": "111.1 小时",
   "credit_total_usd": 5.0,
   "credit_used_estimate_usd": 0.45,
   "credit_remaining_estimate_usd": 4.55,
@@ -14,7 +14,7 @@
   "billing_status": "CURRENT",
   "spend_alert_usd": 5,
   "allowance_note": "每月 $5 额度（Free Plan），每月 1 日刷新",
-  "updated_at": "2026-12-05 16:01:13",
+  "updated_at": "2026-12-05 16:06:17",
   "stale": false,
   "starter_credit_used_usd": 0.55,
   "starter_credit_total_usd": 1.0,
@@ -22,6 +22,6 @@
   "starter_credit_expires": "2026-12-06",
   "starter_credit_verified_at": "2026-12-05 19:30",
   "egress_budget_gb": 55.5,
-  "egress_used_gb": 0.53,
-  "egress_remaining_estimate_gb": 55.0
+  "egress_used_gb": 0.59,
+  "egress_remaining_estimate_gb": 54.9
 }
