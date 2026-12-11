@@ -15,7 +15,7 @@
   "spend_alert_usd": 5,
   "allowance_note": "每月 $5 额度（Free Plan），每月 1 日刷新",
   "updated_at": "2026-12-11 09:24:59",
-  "stale": false,
+  "stale": true,
   "egress_budget_gb": 55.5,
   "egress_used_gb": 0.94,
   "egress_remaining_estimate_gb": 54.6
